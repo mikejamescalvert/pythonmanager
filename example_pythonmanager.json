@@ -1,0 +1,21 @@
+{
+    "python_executable": "python3",
+    "programs": [
+        {
+            "name": "myapp",
+            "script": "src/main.py",
+            "args": ["--port", "8080"],
+            "env": {
+                "DEBUG": "true"
+            },
+            "working_dir": "src",
+            "auto_restart": true
+        },
+        {
+            "name": "worker",
+            "script": "worker.py",
+            "args": [],
+            "auto_restart": false
+        }
+    ]
+}

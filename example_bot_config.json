@@ -1,0 +1,8 @@
+{
+    "telegram_token": "YOUR_BOT_TOKEN_HERE",
+    "repo_path": "/path/to/your/repository",
+    "allowed_user_ids": [123456789],
+    "git_remote": "origin",
+    "git_branch": "main",
+    "settings_file": "pythonmanager.json"
+}
